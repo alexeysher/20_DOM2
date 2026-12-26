@@ -42,7 +42,7 @@ function addItem() {
     console.log("Add Item");
     const trimmedName = nameInput.value.trim();
     if (trimmedName === "") {
-        message.textContent = "Enter an item name";
+        showMessage("Enter an item name");
         return;
     }
     const item = document.createElement("li");
