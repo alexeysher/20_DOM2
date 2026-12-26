@@ -60,7 +60,7 @@ function removeItem(e) {
     // removes from the list the item containing the button
     // shows to the user a corresponding message
     console.log("Remove");
-    item = e.target.parentNode;
+    const item = e.target.parentNode;
     item.remove();
     showMessage(`Item ${item.getAttribute("name")} removed`);
     showCounter();
@@ -75,7 +75,7 @@ function removeFirstItem() {
         showMessage("Can't remove an item. The list is empty");
         return;
     }
-    firstItem = itemList.firstElementChild;
+    const firstItem = itemList.firstElementChild;
     firstItem.remove();
     showMessage(`Item ${firstItem.getAttribute("name")} removed`);
     showCounter();
